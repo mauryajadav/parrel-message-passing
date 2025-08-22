@@ -1,0 +1,29 @@
+#pragma prutor-mpi-args: -np 12 -ppn 6
+#pragma prutor-mpi-sysargs: Px N Steps Seed Stencil
+
+Stencil=5
+(time in sec)
+
+N=512
+t1=0.616
+t2=0.395
+t3=0.704
+
+N=2048
+t1=5.32
+t2=9.9
+t3=11.09
+
+--------------
+Stencil=9
+(time in sec)
+
+N=512
+t1=0.38
+t2=0.72
+t3=0.67
+
+N=2048
+t1=10.02
+t2=9.73
+t3=9.88
